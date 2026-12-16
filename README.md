@@ -122,3 +122,6 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 
 ## Conclusion
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements—including color temperature, perspective, lighting pools, and specific foreground/background subjects. Through structured iteration from basic descriptions to fine-tuned stylistic prompts, both landscape and urban night scenes were reproduced with high visual fidelity.
+
+## Result
+The experiment was successfully completed by analyzing the given image, identifying its key visual elements, and creating a detailed text prompt. The prompt was used in an AI image generation tool to reproduce an image similar to the original. The generated image was compared with the reference image, demonstrating how precise prompt engineering helps achieve better image reproduction.
